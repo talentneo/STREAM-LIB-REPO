@@ -21,8 +21,8 @@
       "name": "tvbox线路-test"
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jiusanzhou/tvbox/HEAD/tvbox.json",
-      "name": "tvbox线路"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Warqiz/tvbox-config/HEAD/marco_config.json",
+      "name": "tvbox-config线路"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Inliang/tvbox/HEAD/feimao.json",
@@ -49,12 +49,8 @@
       "name": "ym-tvbox线路-tvbox-all"
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/HEAD/caijia_wang2xiao.json",
-      "name": "fq-agent-api线路-caijia_wang2xiao"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/HEAD/caijia_wang2xiao_backup.json",
-      "name": "fq-agent-api线路-caijia_wang2xiao_backup"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/citfhw/tvbox/HEAD/api.json",
+      "name": "tvbox线路"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/HEAD/m.json",
@@ -73,8 +69,16 @@
       "name": "ysc-config线路-doubao_lite"
     },
     {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/line_wang39.json",
+      "name": "ysc-config线路-line_wang39"
+    },
+    {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/line_wangerxiao.json",
       "name": "ysc-config线路-line_wangerxiao"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaojunxiangfree/ming-tv/HEAD/test_config.json",
+      "name": "ming-tv线路"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
@@ -83,6 +87,14 @@
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/HEAD/n.json",
       "name": "tvbox_setfile线路-n"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/HEAD/config.json",
+      "name": "tvbox线路-config"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/HEAD/config-pc.json",
+      "name": "tvbox线路-config-pc"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/HEAD/tvbox.json",
@@ -115,10 +127,6 @@
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/line_4k39_20261226.json",
       "name": "ysc-config线路-line_4k39_20261226"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/172137385/tvbox-config/HEAD/yingshicang.json",
-      "name": "tvbox-config线路"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/HEAD/config.json",
