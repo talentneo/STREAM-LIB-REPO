@@ -21,164 +21,36 @@
       "name": "tvbox线路-test"
     },
     {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Inliang/tvbox/HEAD/feimao.json",
+      "name": "tvbox线路-feimao"
+    },
+    {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/HEAD/wv.json",
       "name": "tvbox线路-wv"
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/dy.json",
-      "name": "dytt线路-dy"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Inliang/tvbox/HEAD/zijian.json",
+      "name": "tvbox线路-zijian"
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm.json",
-      "name": "dytt线路-k74-dm"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Inliang/tvbox/HEAD/zijian-full.json",
+      "name": "tvbox线路-zijian-full"
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm10.json",
-      "name": "dytt线路-k74-dm10"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/adminccll/tvbox-config/HEAD/catv.json",
+      "name": "tvbox-config线路-catv"
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm11.json",
-      "name": "dytt线路-k74-dm11"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/adminccll/tvbox-config/HEAD/tv-safe.json",
+      "name": "tvbox-config线路-tv-safe"
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm12.json",
-      "name": "dytt线路-k74-dm12"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/adminccll/tvbox-config/HEAD/tvbox.json",
+      "name": "tvbox-config线路-tvbox"
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm13.json",
-      "name": "dytt线路-k74-dm13"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm14.json",
-      "name": "dytt线路-k74-dm14"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm15.json",
-      "name": "dytt线路-k74-dm15"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm16.json",
-      "name": "dytt线路-k74-dm16"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm17.json",
-      "name": "dytt线路-k74-dm17"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm18.json",
-      "name": "dytt线路-k74-dm18"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm19.json",
-      "name": "dytt线路-k74-dm19"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm2.json",
-      "name": "dytt线路-k74-dm2"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm20.json",
-      "name": "dytt线路-k74-dm20"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm21.json",
-      "name": "dytt线路-k74-dm21"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm22.json",
-      "name": "dytt线路-k74-dm22"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm23.json",
-      "name": "dytt线路-k74-dm23"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm24.json",
-      "name": "dytt线路-k74-dm24"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm25.json",
-      "name": "dytt线路-k74-dm25"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm26.json",
-      "name": "dytt线路-k74-dm26"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm27.json",
-      "name": "dytt线路-k74-dm27"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm28.json",
-      "name": "dytt线路-k74-dm28"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm29.json",
-      "name": "dytt线路-k74-dm29"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm3.json",
-      "name": "dytt线路-k74-dm3"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm30.json",
-      "name": "dytt线路-k74-dm30"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm4.json",
-      "name": "dytt线路-k74-dm4"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm5.json",
-      "name": "dytt线路-k74-dm5"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm6.json",
-      "name": "dytt线路-k74-dm6"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm7.json",
-      "name": "dytt线路-k74-dm7"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm8.json",
-      "name": "dytt线路-k74-dm8"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dm9.json",
-      "name": "dytt线路-k74-dm9"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-dytt.json",
-      "name": "dytt线路-k74-dytt"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-solo.json",
-      "name": "dytt线路-k74-solo"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-solo2.json",
-      "name": "dytt线路-k74-solo2"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-solo3.json",
-      "name": "dytt线路-k74-solo3"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-solo4.json",
-      "name": "dytt线路-k74-solo4"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-solo5.json",
-      "name": "dytt线路-k74-solo5"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-solo6.json",
-      "name": "dytt线路-k74-solo6"
-    },
-    {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/HEAD/k74-solo7.json",
-      "name": "dytt线路-k74-solo7"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/a9444914-prog/tvbox-config/HEAD/config.json",
+      "name": "tvbox-config线路"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/HEAD/m.json",
@@ -193,12 +65,68 @@
       "name": "youhuyan-tv-api线路-moyu"
     },
     {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/doubao_lite.json",
+      "name": "ysc-config线路-doubao_lite"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/line_wang39.json",
+      "name": "ysc-config线路-line_wang39"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/line_wangerxiao.json",
+      "name": "ysc-config线路-line_wangerxiao"
+    },
+    {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
       "name": "svip线路"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/HEAD/n.json",
       "name": "tvbox_setfile线路-n"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/HEAD/tvbox.json",
+      "name": "youhuyan-tv-api线路-tvbox"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/HEAD/youhuyan.json",
+      "name": "youhuyan-tv-api线路-youhuyan"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/doubao.json",
+      "name": "ysc-config线路-doubao"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/doubao_hybrid_v2.json",
+      "name": "ysc-config线路-doubao_hybrid_v2"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/doubao_test.json",
+      "name": "ysc-config线路-doubao_test"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/doubao_universal.json",
+      "name": "ysc-config线路-doubao_universal"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/doubao_universal2.json",
+      "name": "ysc-config线路-doubao_universal2"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/mytv2026/ysc-config/HEAD/line_4k39_20261226.json",
+      "name": "ysc-config线路-line_4k39_20261226"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Zhang-Sean/tvbox-api/HEAD/tvbox.json",
+      "name": "tvbox-api线路"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/HEAD/config.json",
+      "name": "tvbox_setfile线路-config"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/HEAD/tvbox.json",
+      "name": "tvbox_setfile线路-tvbox"
     }
   ]
 }
